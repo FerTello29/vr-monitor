@@ -3,7 +3,7 @@
 Dashboard remoto de solo lectura: HTML5 + Bootstrap 5 (copia local en `vendor/`, licencia MIT) + JS ES modules.
 
 - **WSS directo** a EC2 (`wss://DOMINIO/ws/monitor`): snapshot inicial y cambios confirmados sin recargar.
-- **REST por Vercel** (`https://PROYECTO.vercel.app/api`): health, ready y recuperación del estado al reconectar.
+- **REST por Vercel** (`https://vr-proxy-kappa.vercel.app/api`): health, ready y recuperación del estado al reconectar.
 - Reconexión exponencial con jitter, heartbeat, control de `version` (descarta mensajes antiguos), cronómetro que
   solo interpola mientras el intento está `EN_CURSO`, datos con `textContent`, CSP estricta, tabla apilada en móvil.
 

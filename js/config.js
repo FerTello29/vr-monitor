@@ -4,9 +4,9 @@ const params = new URLSearchParams(location.search);
 
 export const CONFIG = Object.freeze({
   // REST a través del proxy Vercel (HTTPS). Evita Mixed Content desde GitHub Pages.
-  API_BASE: params.get('api') ?? 'https://PROYECTO.vercel.app/api',
+  API_BASE: params.get('api') ?? 'https://vr-proxy-kappa.vercel.app/api',
   // WSS directo a EC2/Nginx (Vercel no transporta WebSockets).
-  WS_URL: params.get('ws') ?? 'wss://vr-alumno.duckdns.org/ws/monitor',
+  WS_URL: params.get('ws') ?? 'wss://vr-fertello.duckdns.org/ws/monitor',
   HEALTH_INTERVAL_MS: 15000,
   HEARTBEAT_TIMEOUT_MS: 60000,
   RECONNECT_BASE_MS: 1000,
