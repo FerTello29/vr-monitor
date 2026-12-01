@@ -1,0 +1,19 @@
+:root { color-scheme: light dark; }
+body { background: var(--bs-body-bg); }
+.estado-item { background: var(--bs-body-bg); border: 1px solid var(--bs-border-color); border-radius: .5rem; padding: .5rem .75rem; height: 100%; }
+.estado-item .etiqueta { font-size: .8rem; color: var(--bs-secondary-color); }
+.kpi-titulo { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--bs-secondary-color); margin-bottom: .25rem; }
+.kpi-valor { font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; margin-bottom: .5rem; font-variant-numeric: tabular-nums; }
+.contenedor .icono { font-size: 1.2rem; line-height: 1; }
+.contenedor.completo { border-color: var(--bs-success); }
+.progress-bar { transition: width .4s ease; }
+.tabla-intentos td, .tabla-intentos th { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { .progress-bar { transition: none; } }
+
+/* Tabla apilada en móvil */
+@media (max-width: 575.98px) {
+  .tabla-intentos thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tabla-intentos tr { display: block; border-bottom: 1px solid var(--bs-border-color); padding: .25rem 0; }
+  .tabla-intentos td { display: flex; justify-content: space-between; border: 0; }
+  .tabla-intentos td::before { content: attr(data-label); color: var(--bs-secondary-color); margin-right: 1rem; }
+}
